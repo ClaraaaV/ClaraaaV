@@ -1,16 +1,22 @@
-## Hi there 👋
+# Clara Verrier! 👋
 
-<!--
-**ClaraaaV/ClaraaaV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 Computer Science Engineering Student at [EPITA](https://www.epita.fr/en/)
 
-Here are some ideas to get you started:
+Passionate about software engineering and algorithmics. I am currently building my skills in low-level programming, object-oriented design, and data structures.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ My Tech Stack
+
+<div align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,postgres,py,js" />
+  </a>
+</div>
+
+---
+
+### 📫 Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/clara-verrier-9019812b1/)
+- [Email](clara.verrier@epita.fr)
